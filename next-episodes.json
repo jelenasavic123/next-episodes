@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:17:56.100488+00:00",
+  "updatedAt": "2026-12-10T17:33:36.709762+00:00",
   "episodes": [
     {
       "id": "moguca-ljubav-muhtemel-ask",
@@ -82,6 +82,16 @@
       "image": "https://turskeserije.tv/wp-content/uploads/2025/10/tasacak-bu-deniz-sa-prevodom.jpg"
     },
     {
+      "id": "asiye",
+      "title": "asiye",
+      "sourceUrl": "https://turskeserije.tv/asiye/",
+      "nextEpisode": "2026-12-12T11:59:00+01:00",
+      "date": "12.12.2026",
+      "dateISO": "2026-12-12",
+      "time": "11:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
+    },
+    {
       "id": "planina-ljubavi-gonul-dagi",
       "title": "planina-ljubavi-gonul-dagi",
       "sourceUrl": "https://turskeserije.tv/gonul-dagi/",
@@ -140,6 +150,16 @@
       "dateISO": "2026-12-13",
       "time": "23:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2026/09/omur-usta-sa-prevodom.jpg"
+    },
+    {
+      "id": "ljubicica-menekse",
+      "title": "ljubicica-menekse",
+      "sourceUrl": "https://turskeserije.tv/menekse/",
+      "nextEpisode": "2026-12-14T07:00:00+01:00",
+      "date": "14.12.2026",
+      "dateISO": "2026-12-14",
+      "time": "07:00",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
     },
     {
       "id": "brak-je-predivan-evlilik-guzeldir",
@@ -289,6 +309,16 @@
     ],
     "2026-12-12": [
       {
+        "id": "asiye",
+        "title": "asiye",
+        "sourceUrl": "https://turskeserije.tv/asiye/",
+        "nextEpisode": "2026-12-12T11:59:00+01:00",
+        "date": "12.12.2026",
+        "dateISO": "2026-12-12",
+        "time": "11:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
+      },
+      {
         "id": "planina-ljubavi-gonul-dagi",
         "title": "planina-ljubavi-gonul-dagi",
         "sourceUrl": "https://turskeserije.tv/gonul-dagi/",
@@ -352,6 +382,16 @@
       }
     ],
     "2026-12-14": [
+      {
+        "id": "ljubicica-menekse",
+        "title": "ljubicica-menekse",
+        "sourceUrl": "https://turskeserije.tv/menekse/",
+        "nextEpisode": "2026-12-14T07:00:00+01:00",
+        "date": "14.12.2026",
+        "dateISO": "2026-12-14",
+        "time": "07:00",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
+      },
       {
         "id": "brak-je-predivan-evlilik-guzeldir",
         "title": "brak-je-predivan-evlilik-guzeldir",
