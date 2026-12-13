@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-12T23:55:19.163731+00:00",
+  "updatedAt": "2026-12-13T23:39:28.362706+00:00",
   "episodes": [
-    {
-      "id": "asiye",
-      "title": "asiye",
-      "sourceUrl": "https://turskeserije.tv/asiye/",
-      "nextEpisode": "2026-12-13T11:59:00+01:00",
-      "date": "13.12.2026",
-      "dateISO": "2026-12-13",
-      "time": "11:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
-    },
-    {
-      "id": "daha-on-yedi-samo-17",
-      "title": "daha-on-yedi-samo-17",
-      "sourceUrl": "https://turskeserije.tv/daha-on-yedi/",
-      "nextEpisode": "2026-12-13T23:59:00+01:00",
-      "date": "13.12.2026",
-      "dateISO": "2026-12-13",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/05/daha-on-yedi-sa-prevodom.jpg"
-    },
-    {
-      "id": "organizacija-teskilat",
-      "title": "organizacija-teskilat",
-      "sourceUrl": "https://turskeserije.tv/teskilat/",
-      "nextEpisode": "2026-12-13T23:59:00+01:00",
-      "date": "13.12.2026",
-      "dateISO": "2026-12-13",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2021/03/teskilat-sa-prevodom.jpg"
-    },
-    {
-      "id": "majstor-omur-omur-usta",
-      "title": "majstor-omur-omur-usta",
-      "sourceUrl": "https://turskeserije.tv/omur-usta/",
-      "nextEpisode": "2026-12-13T23:59:00+01:00",
-      "date": "13.12.2026",
-      "dateISO": "2026-12-13",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/09/omur-usta-sa-prevodom.jpg"
-    },
     {
       "id": "ljubicica-menekse",
       "title": "ljubicica-menekse",
@@ -182,6 +142,16 @@
       "image": "https://turskeserije.tv/wp-content/uploads/2025/10/tasacak-bu-deniz-sa-prevodom.jpg"
     },
     {
+      "id": "asiye",
+      "title": "asiye",
+      "sourceUrl": "https://turskeserije.tv/asiye/",
+      "nextEpisode": "2026-12-19T11:59:00+01:00",
+      "date": "19.12.2026",
+      "dateISO": "2026-12-19",
+      "time": "11:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
+    },
+    {
       "id": "planina-ljubavi-gonul-dagi",
       "title": "planina-ljubavi-gonul-dagi",
       "sourceUrl": "https://turskeserije.tv/gonul-dagi/",
@@ -200,51 +170,39 @@
       "dateISO": "2026-12-19",
       "time": "23:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2025/10/guller-ve-gunahlar-sa-prevodom.jpg"
+    },
+    {
+      "id": "daha-on-yedi-samo-17",
+      "title": "daha-on-yedi-samo-17",
+      "sourceUrl": "https://turskeserije.tv/daha-on-yedi/",
+      "nextEpisode": "2026-12-20T23:59:00+01:00",
+      "date": "20.12.2026",
+      "dateISO": "2026-12-20",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/05/daha-on-yedi-sa-prevodom.jpg"
+    },
+    {
+      "id": "organizacija-teskilat",
+      "title": "organizacija-teskilat",
+      "sourceUrl": "https://turskeserije.tv/teskilat/",
+      "nextEpisode": "2026-12-20T23:59:00+01:00",
+      "date": "20.12.2026",
+      "dateISO": "2026-12-20",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2021/03/teskilat-sa-prevodom.jpg"
+    },
+    {
+      "id": "majstor-omur-omur-usta",
+      "title": "majstor-omur-omur-usta",
+      "sourceUrl": "https://turskeserije.tv/omur-usta/",
+      "nextEpisode": "2026-12-20T23:59:00+01:00",
+      "date": "20.12.2026",
+      "dateISO": "2026-12-20",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/09/omur-usta-sa-prevodom.jpg"
     }
   ],
   "days": {
-    "2026-12-13": [
-      {
-        "id": "asiye",
-        "title": "asiye",
-        "sourceUrl": "https://turskeserije.tv/asiye/",
-        "nextEpisode": "2026-12-13T11:59:00+01:00",
-        "date": "13.12.2026",
-        "dateISO": "2026-12-13",
-        "time": "11:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
-      },
-      {
-        "id": "daha-on-yedi-samo-17",
-        "title": "daha-on-yedi-samo-17",
-        "sourceUrl": "https://turskeserije.tv/daha-on-yedi/",
-        "nextEpisode": "2026-12-13T23:59:00+01:00",
-        "date": "13.12.2026",
-        "dateISO": "2026-12-13",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/05/daha-on-yedi-sa-prevodom.jpg"
-      },
-      {
-        "id": "organizacija-teskilat",
-        "title": "organizacija-teskilat",
-        "sourceUrl": "https://turskeserije.tv/teskilat/",
-        "nextEpisode": "2026-12-13T23:59:00+01:00",
-        "date": "13.12.2026",
-        "dateISO": "2026-12-13",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2021/03/teskilat-sa-prevodom.jpg"
-      },
-      {
-        "id": "majstor-omur-omur-usta",
-        "title": "majstor-omur-omur-usta",
-        "sourceUrl": "https://turskeserije.tv/omur-usta/",
-        "nextEpisode": "2026-12-13T23:59:00+01:00",
-        "date": "13.12.2026",
-        "dateISO": "2026-12-13",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/09/omur-usta-sa-prevodom.jpg"
-      }
-    ],
     "2026-12-14": [
       {
         "id": "ljubicica-menekse",
@@ -397,6 +355,16 @@
     ],
     "2026-12-19": [
       {
+        "id": "asiye",
+        "title": "asiye",
+        "sourceUrl": "https://turskeserije.tv/asiye/",
+        "nextEpisode": "2026-12-19T11:59:00+01:00",
+        "date": "19.12.2026",
+        "dateISO": "2026-12-19",
+        "time": "11:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
+      },
+      {
         "id": "planina-ljubavi-gonul-dagi",
         "title": "planina-ljubavi-gonul-dagi",
         "sourceUrl": "https://turskeserije.tv/gonul-dagi/",
@@ -415,6 +383,38 @@
         "dateISO": "2026-12-19",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2025/10/guller-ve-gunahlar-sa-prevodom.jpg"
+      }
+    ],
+    "2026-12-20": [
+      {
+        "id": "daha-on-yedi-samo-17",
+        "title": "daha-on-yedi-samo-17",
+        "sourceUrl": "https://turskeserije.tv/daha-on-yedi/",
+        "nextEpisode": "2026-12-20T23:59:00+01:00",
+        "date": "20.12.2026",
+        "dateISO": "2026-12-20",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/05/daha-on-yedi-sa-prevodom.jpg"
+      },
+      {
+        "id": "organizacija-teskilat",
+        "title": "organizacija-teskilat",
+        "sourceUrl": "https://turskeserije.tv/teskilat/",
+        "nextEpisode": "2026-12-20T23:59:00+01:00",
+        "date": "20.12.2026",
+        "dateISO": "2026-12-20",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2021/03/teskilat-sa-prevodom.jpg"
+      },
+      {
+        "id": "majstor-omur-omur-usta",
+        "title": "majstor-omur-omur-usta",
+        "sourceUrl": "https://turskeserije.tv/omur-usta/",
+        "nextEpisode": "2026-12-20T23:59:00+01:00",
+        "date": "20.12.2026",
+        "dateISO": "2026-12-20",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/09/omur-usta-sa-prevodom.jpg"
       }
     ]
   }
