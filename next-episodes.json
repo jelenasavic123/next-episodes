@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2026-12-16T18:48:23.760892+00:00",
+  "updatedAt": "2026-12-17T08:31:14.754863+00:00",
   "episodes": [
-    {
-      "id": "vrata-ljubavi-sevdan-bir-ates",
-      "title": "vrata-ljubavi-sevdan-bir-ates",
-      "sourceUrl": "https://turskeserije.tv/sevdan-bir-ates/",
-      "nextEpisode": "2026-12-16T23:59:00+01:00",
-      "date": "16.12.2026",
-      "dateISO": "2026-12-16",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/09/sevdan-bir-ates-sa-prevodom.jpg"
-    },
-    {
-      "id": "nevesta-klopka-ljubavi-gelin",
-      "title": "nevesta-klopka-ljubavi-gelin",
-      "sourceUrl": "https://turskeserije.tv/gelin/",
-      "nextEpisode": "2026-12-16T23:59:00+01:00",
-      "date": "16.12.2026",
-      "dateISO": "2026-12-16",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
-    },
     {
       "id": "moguca-ljubav-muhtemel-ask",
       "title": "moguca-ljubav-muhtemel-ask",
@@ -50,6 +30,16 @@
       "dateISO": "2026-12-17",
       "time": "23:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2026/09/gunesin-dogdugu-yer-sa-prevodom.jpg"
+    },
+    {
+      "id": "nevesta-klopka-ljubavi-gelin",
+      "title": "nevesta-klopka-ljubavi-gelin",
+      "sourceUrl": "https://turskeserije.tv/gelin/",
+      "nextEpisode": "2026-12-17T23:59:00+01:00",
+      "date": "17.12.2026",
+      "dateISO": "2026-12-17",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
     },
     {
       "id": "sudbinom-povezani-arafta",
@@ -200,31 +190,29 @@
       "dateISO": "2026-12-22",
       "time": "23:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2026/09/anne-yarisi-sa-prevodom.jpg"
+    },
+    {
+      "id": "najbolji-san-esref-jedini-esref-tek",
+      "title": "najbolji-san-esref-jedini-esref-tek",
+      "sourceUrl": "https://turskeserije.tv/esref-tek/",
+      "nextEpisode": "2026-12-22T23:59:00+01:00",
+      "date": "22.12.2026",
+      "dateISO": "2026-12-22",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
+    },
+    {
+      "id": "vrata-ljubavi-sevdan-bir-ates",
+      "title": "vrata-ljubavi-sevdan-bir-ates",
+      "sourceUrl": "https://turskeserije.tv/sevdan-bir-ates/",
+      "nextEpisode": "2026-12-23T23:59:00+01:00",
+      "date": "23.12.2026",
+      "dateISO": "2026-12-23",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/09/sevdan-bir-ates-sa-prevodom.jpg"
     }
   ],
   "days": {
-    "2026-12-16": [
-      {
-        "id": "vrata-ljubavi-sevdan-bir-ates",
-        "title": "vrata-ljubavi-sevdan-bir-ates",
-        "sourceUrl": "https://turskeserije.tv/sevdan-bir-ates/",
-        "nextEpisode": "2026-12-16T23:59:00+01:00",
-        "date": "16.12.2026",
-        "dateISO": "2026-12-16",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/09/sevdan-bir-ates-sa-prevodom.jpg"
-      },
-      {
-        "id": "nevesta-klopka-ljubavi-gelin",
-        "title": "nevesta-klopka-ljubavi-gelin",
-        "sourceUrl": "https://turskeserije.tv/gelin/",
-        "nextEpisode": "2026-12-16T23:59:00+01:00",
-        "date": "16.12.2026",
-        "dateISO": "2026-12-16",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
-      }
-    ],
     "2026-12-17": [
       {
         "id": "moguca-ljubav-muhtemel-ask",
@@ -255,6 +243,16 @@
         "dateISO": "2026-12-17",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2026/09/gunesin-dogdugu-yer-sa-prevodom.jpg"
+      },
+      {
+        "id": "nevesta-klopka-ljubavi-gelin",
+        "title": "nevesta-klopka-ljubavi-gelin",
+        "sourceUrl": "https://turskeserije.tv/gelin/",
+        "nextEpisode": "2026-12-17T23:59:00+01:00",
+        "date": "17.12.2026",
+        "dateISO": "2026-12-17",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
       }
     ],
     "2026-12-18": [
@@ -415,6 +413,28 @@
         "dateISO": "2026-12-22",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2026/09/anne-yarisi-sa-prevodom.jpg"
+      },
+      {
+        "id": "najbolji-san-esref-jedini-esref-tek",
+        "title": "najbolji-san-esref-jedini-esref-tek",
+        "sourceUrl": "https://turskeserije.tv/esref-tek/",
+        "nextEpisode": "2026-12-22T23:59:00+01:00",
+        "date": "22.12.2026",
+        "dateISO": "2026-12-22",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
+      }
+    ],
+    "2026-12-23": [
+      {
+        "id": "vrata-ljubavi-sevdan-bir-ates",
+        "title": "vrata-ljubavi-sevdan-bir-ates",
+        "sourceUrl": "https://turskeserije.tv/sevdan-bir-ates/",
+        "nextEpisode": "2026-12-23T23:59:00+01:00",
+        "date": "23.12.2026",
+        "dateISO": "2026-12-23",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/09/sevdan-bir-ates-sa-prevodom.jpg"
       }
     ]
   }
