@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-18T14:51:06.324525+00:00",
+  "updatedAt": "2026-12-19T13:58:50.384376+00:00",
   "episodes": [
-    {
-      "id": "sudbinom-povezani-arafta",
-      "title": "sudbinom-povezani-arafta",
-      "sourceUrl": "https://turskeserije.tv/arafta/",
-      "nextEpisode": "2026-12-18T23:59:00+01:00",
-      "date": "18.12.2026",
-      "dateISO": "2026-12-18",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2025/11/arafta-sa-prevodom.jpg"
-    },
-    {
-      "id": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
-      "title": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
-      "sourceUrl": "https://turskeserije.tv/kizilcik-serbeti/",
-      "nextEpisode": "2026-12-18T23:59:00+01:00",
-      "date": "18.12.2026",
-      "dateISO": "2026-12-18",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2022/11/kizilcik-serbeti-sa-prevodom.jpg"
-    },
-    {
-      "id": "nevesta-klopka-ljubavi-gelin",
-      "title": "nevesta-klopka-ljubavi-gelin",
-      "sourceUrl": "https://turskeserije.tv/gelin/",
-      "nextEpisode": "2026-12-18T23:59:00+01:00",
-      "date": "18.12.2026",
-      "dateISO": "2026-12-18",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
-    },
-    {
-      "id": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
-      "title": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
-      "sourceUrl": "https://turskeserije.tv/tasacak-bu-deniz/",
-      "nextEpisode": "2026-12-18T23:59:00+01:00",
-      "date": "18.12.2026",
-      "dateISO": "2026-12-18",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2025/10/tasacak-bu-deniz-sa-prevodom.jpg"
-    },
     {
       "id": "asiye",
       "title": "asiye",
@@ -122,6 +82,16 @@
       "image": "https://turskeserije.tv/wp-content/uploads/2026/09/evlilik-guzeldir-sa-prevodom.jpg"
     },
     {
+      "id": "sudbinom-povezani-arafta",
+      "title": "sudbinom-povezani-arafta",
+      "sourceUrl": "https://turskeserije.tv/arafta/",
+      "nextEpisode": "2026-12-21T23:59:00+01:00",
+      "date": "21.12.2026",
+      "dateISO": "2026-12-21",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2025/11/arafta-sa-prevodom.jpg"
+    },
+    {
       "id": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
       "title": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
       "sourceUrl": "https://turskeserije.tv/alti-ustu-istanbul/",
@@ -142,6 +112,16 @@
       "image": "https://turskeserije.tv/wp-content/uploads/2024/11/uzak-sehir-sa-prevodom.jpg"
     },
     {
+      "id": "nevesta-klopka-ljubavi-gelin",
+      "title": "nevesta-klopka-ljubavi-gelin",
+      "sourceUrl": "https://turskeserije.tv/gelin/",
+      "nextEpisode": "2026-12-21T23:59:00+01:00",
+      "date": "21.12.2026",
+      "dateISO": "2026-12-21",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
+    },
+    {
       "id": "slana-kafa-tuzlu-kahve",
       "title": "slana-kafa-tuzlu-kahve",
       "sourceUrl": "https://turskeserije.tv/tuzlu-kahve/",
@@ -160,16 +140,6 @@
       "dateISO": "2026-12-22",
       "time": "23:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2026/09/anne-yarisi-sa-prevodom.jpg"
-    },
-    {
-      "id": "najbolji-san-esref-jedini-esref-tek",
-      "title": "najbolji-san-esref-jedini-esref-tek",
-      "sourceUrl": "https://turskeserije.tv/esref-tek/",
-      "nextEpisode": "2026-12-22T23:59:00+01:00",
-      "date": "22.12.2026",
-      "dateISO": "2026-12-22",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
     },
     {
       "id": "vrata-ljubavi-sevdan-bir-ates",
@@ -202,69 +172,27 @@
       "image": "https://turskeserije.tv/wp-content/uploads/2026/09/gunesin-dogdugu-yer-sa-prevodom.jpg"
     },
     {
-      "id": "suncani-dani-gunesli-gunler",
-      "title": "suncani-dani-gunesli-gunler",
-      "sourceUrl": "https://turskeserije.tv/gunesli-gunler/",
-      "nextEpisode": "2026-12-24T23:59:00+01:00",
-      "date": "24.12.2026",
-      "dateISO": "2026-12-24",
+      "id": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
+      "title": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
+      "sourceUrl": "https://turskeserije.tv/kizilcik-serbeti/",
+      "nextEpisode": "2026-12-25T23:59:00+01:00",
+      "date": "25.12.2026",
+      "dateISO": "2026-12-25",
       "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/gunesli-gunler-sa-prevodom.jpg"
+      "image": "https://turskeserije.tv/wp-content/uploads/2022/11/kizilcik-serbeti-sa-prevodom.jpg"
     },
     {
-      "id": "crni-bunar-karakuyu",
-      "title": "crni-bunar-karakuyu",
-      "sourceUrl": "https://turskeserije.tv/karakuyu/",
-      "nextEpisode": "2026-12-24T23:59:00+01:00",
-      "date": "24.12.2026",
-      "dateISO": "2026-12-24",
+      "id": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
+      "title": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
+      "sourceUrl": "https://turskeserije.tv/tasacak-bu-deniz/",
+      "nextEpisode": "2026-12-25T23:59:00+01:00",
+      "date": "25.12.2026",
+      "dateISO": "2026-12-25",
       "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/karakuyu-sa-prevodom.jpg"
+      "image": "https://turskeserije.tv/wp-content/uploads/2025/10/tasacak-bu-deniz-sa-prevodom.jpg"
     }
   ],
   "days": {
-    "2026-12-18": [
-      {
-        "id": "sudbinom-povezani-arafta",
-        "title": "sudbinom-povezani-arafta",
-        "sourceUrl": "https://turskeserije.tv/arafta/",
-        "nextEpisode": "2026-12-18T23:59:00+01:00",
-        "date": "18.12.2026",
-        "dateISO": "2026-12-18",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2025/11/arafta-sa-prevodom.jpg"
-      },
-      {
-        "id": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
-        "title": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
-        "sourceUrl": "https://turskeserije.tv/kizilcik-serbeti/",
-        "nextEpisode": "2026-12-18T23:59:00+01:00",
-        "date": "18.12.2026",
-        "dateISO": "2026-12-18",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2022/11/kizilcik-serbeti-sa-prevodom.jpg"
-      },
-      {
-        "id": "nevesta-klopka-ljubavi-gelin",
-        "title": "nevesta-klopka-ljubavi-gelin",
-        "sourceUrl": "https://turskeserije.tv/gelin/",
-        "nextEpisode": "2026-12-18T23:59:00+01:00",
-        "date": "18.12.2026",
-        "dateISO": "2026-12-18",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
-      },
-      {
-        "id": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
-        "title": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
-        "sourceUrl": "https://turskeserije.tv/tasacak-bu-deniz/",
-        "nextEpisode": "2026-12-18T23:59:00+01:00",
-        "date": "18.12.2026",
-        "dateISO": "2026-12-18",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2025/10/tasacak-bu-deniz-sa-prevodom.jpg"
-      }
-    ],
     "2026-12-19": [
       {
         "id": "asiye",
@@ -351,6 +279,16 @@
         "image": "https://turskeserije.tv/wp-content/uploads/2026/09/evlilik-guzeldir-sa-prevodom.jpg"
       },
       {
+        "id": "sudbinom-povezani-arafta",
+        "title": "sudbinom-povezani-arafta",
+        "sourceUrl": "https://turskeserije.tv/arafta/",
+        "nextEpisode": "2026-12-21T23:59:00+01:00",
+        "date": "21.12.2026",
+        "dateISO": "2026-12-21",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2025/11/arafta-sa-prevodom.jpg"
+      },
+      {
         "id": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
         "title": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
         "sourceUrl": "https://turskeserije.tv/alti-ustu-istanbul/",
@@ -369,6 +307,16 @@
         "dateISO": "2026-12-21",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2024/11/uzak-sehir-sa-prevodom.jpg"
+      },
+      {
+        "id": "nevesta-klopka-ljubavi-gelin",
+        "title": "nevesta-klopka-ljubavi-gelin",
+        "sourceUrl": "https://turskeserije.tv/gelin/",
+        "nextEpisode": "2026-12-21T23:59:00+01:00",
+        "date": "21.12.2026",
+        "dateISO": "2026-12-21",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
       }
     ],
     "2026-12-22": [
@@ -391,16 +339,6 @@
         "dateISO": "2026-12-22",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2026/09/anne-yarisi-sa-prevodom.jpg"
-      },
-      {
-        "id": "najbolji-san-esref-jedini-esref-tek",
-        "title": "najbolji-san-esref-jedini-esref-tek",
-        "sourceUrl": "https://turskeserije.tv/esref-tek/",
-        "nextEpisode": "2026-12-22T23:59:00+01:00",
-        "date": "22.12.2026",
-        "dateISO": "2026-12-22",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
       }
     ],
     "2026-12-23": [
@@ -435,26 +373,28 @@
         "dateISO": "2026-12-24",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2026/09/gunesin-dogdugu-yer-sa-prevodom.jpg"
+      }
+    ],
+    "2026-12-25": [
+      {
+        "id": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
+        "title": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
+        "sourceUrl": "https://turskeserije.tv/kizilcik-serbeti/",
+        "nextEpisode": "2026-12-25T23:59:00+01:00",
+        "date": "25.12.2026",
+        "dateISO": "2026-12-25",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2022/11/kizilcik-serbeti-sa-prevodom.jpg"
       },
       {
-        "id": "suncani-dani-gunesli-gunler",
-        "title": "suncani-dani-gunesli-gunler",
-        "sourceUrl": "https://turskeserije.tv/gunesli-gunler/",
-        "nextEpisode": "2026-12-24T23:59:00+01:00",
-        "date": "24.12.2026",
-        "dateISO": "2026-12-24",
+        "id": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
+        "title": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
+        "sourceUrl": "https://turskeserije.tv/tasacak-bu-deniz/",
+        "nextEpisode": "2026-12-25T23:59:00+01:00",
+        "date": "25.12.2026",
+        "dateISO": "2026-12-25",
         "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/gunesli-gunler-sa-prevodom.jpg"
-      },
-      {
-        "id": "crni-bunar-karakuyu",
-        "title": "crni-bunar-karakuyu",
-        "sourceUrl": "https://turskeserije.tv/karakuyu/",
-        "nextEpisode": "2026-12-24T23:59:00+01:00",
-        "date": "24.12.2026",
-        "dateISO": "2026-12-24",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/karakuyu-sa-prevodom.jpg"
+        "image": "https://turskeserije.tv/wp-content/uploads/2025/10/tasacak-bu-deniz-sa-prevodom.jpg"
       }
     ]
   }
