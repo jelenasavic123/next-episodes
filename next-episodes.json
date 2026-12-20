@@ -1,35 +1,15 @@
 {
-  "updatedAt": "2026-12-19T13:58:50.384376+00:00",
+  "updatedAt": "2026-12-20T14:15:20.036984+00:00",
   "episodes": [
     {
       "id": "asiye",
       "title": "asiye",
       "sourceUrl": "https://turskeserije.tv/asiye/",
-      "nextEpisode": "2026-12-19T11:59:00+01:00",
-      "date": "19.12.2026",
-      "dateISO": "2026-12-19",
+      "nextEpisode": "2026-12-20T11:59:00+01:00",
+      "date": "20.12.2026",
+      "dateISO": "2026-12-20",
       "time": "11:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
-    },
-    {
-      "id": "planina-ljubavi-gonul-dagi",
-      "title": "planina-ljubavi-gonul-dagi",
-      "sourceUrl": "https://turskeserije.tv/gonul-dagi/",
-      "nextEpisode": "2026-12-19T23:59:00+01:00",
-      "date": "19.12.2026",
-      "dateISO": "2026-12-19",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2025/06/gonul-dagi-sa-prevodom.jpg"
-    },
-    {
-      "id": "ruze-i-grehovi-guller-ve-gunahlar-tajne-proslosti",
-      "title": "ruze-i-grehovi-guller-ve-gunahlar-tajne-proslosti",
-      "sourceUrl": "https://turskeserije.tv/guller-ve-gunahlar/",
-      "nextEpisode": "2026-12-19T23:59:00+01:00",
-      "date": "19.12.2026",
-      "dateISO": "2026-12-19",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2025/10/guller-ve-gunahlar-sa-prevodom.jpg"
     },
     {
       "id": "daha-on-yedi-samo-17",
@@ -142,6 +122,16 @@
       "image": "https://turskeserije.tv/wp-content/uploads/2026/09/anne-yarisi-sa-prevodom.jpg"
     },
     {
+      "id": "najbolji-san-esref-jedini-esref-tek",
+      "title": "najbolji-san-esref-jedini-esref-tek",
+      "sourceUrl": "https://turskeserije.tv/esref-tek/",
+      "nextEpisode": "2026-12-22T23:59:00+01:00",
+      "date": "22.12.2026",
+      "dateISO": "2026-12-22",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
+    },
+    {
       "id": "vrata-ljubavi-sevdan-bir-ates",
       "title": "vrata-ljubavi-sevdan-bir-ates",
       "sourceUrl": "https://turskeserije.tv/sevdan-bir-ates/",
@@ -172,6 +162,26 @@
       "image": "https://turskeserije.tv/wp-content/uploads/2026/09/gunesin-dogdugu-yer-sa-prevodom.jpg"
     },
     {
+      "id": "suncani-dani-gunesli-gunler",
+      "title": "suncani-dani-gunesli-gunler",
+      "sourceUrl": "https://turskeserije.tv/gunesli-gunler/",
+      "nextEpisode": "2026-12-24T23:59:00+01:00",
+      "date": "24.12.2026",
+      "dateISO": "2026-12-24",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/gunesli-gunler-sa-prevodom.jpg"
+    },
+    {
+      "id": "crni-bunar-karakuyu",
+      "title": "crni-bunar-karakuyu",
+      "sourceUrl": "https://turskeserije.tv/karakuyu/",
+      "nextEpisode": "2026-12-24T23:59:00+01:00",
+      "date": "24.12.2026",
+      "dateISO": "2026-12-24",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/karakuyu-sa-prevodom.jpg"
+    },
+    {
       "id": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
       "title": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
       "sourceUrl": "https://turskeserije.tv/kizilcik-serbeti/",
@@ -190,42 +200,40 @@
       "dateISO": "2026-12-25",
       "time": "23:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2025/10/tasacak-bu-deniz-sa-prevodom.jpg"
+    },
+    {
+      "id": "planina-ljubavi-gonul-dagi",
+      "title": "planina-ljubavi-gonul-dagi",
+      "sourceUrl": "https://turskeserije.tv/gonul-dagi/",
+      "nextEpisode": "2026-12-26T23:59:00+01:00",
+      "date": "26.12.2026",
+      "dateISO": "2026-12-26",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2025/06/gonul-dagi-sa-prevodom.jpg"
+    },
+    {
+      "id": "ruze-i-grehovi-guller-ve-gunahlar-tajne-proslosti",
+      "title": "ruze-i-grehovi-guller-ve-gunahlar-tajne-proslosti",
+      "sourceUrl": "https://turskeserije.tv/guller-ve-gunahlar/",
+      "nextEpisode": "2026-12-26T23:59:00+01:00",
+      "date": "26.12.2026",
+      "dateISO": "2026-12-26",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2025/10/guller-ve-gunahlar-sa-prevodom.jpg"
     }
   ],
   "days": {
-    "2026-12-19": [
+    "2026-12-20": [
       {
         "id": "asiye",
         "title": "asiye",
         "sourceUrl": "https://turskeserije.tv/asiye/",
-        "nextEpisode": "2026-12-19T11:59:00+01:00",
-        "date": "19.12.2026",
-        "dateISO": "2026-12-19",
+        "nextEpisode": "2026-12-20T11:59:00+01:00",
+        "date": "20.12.2026",
+        "dateISO": "2026-12-20",
         "time": "11:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
       },
-      {
-        "id": "planina-ljubavi-gonul-dagi",
-        "title": "planina-ljubavi-gonul-dagi",
-        "sourceUrl": "https://turskeserije.tv/gonul-dagi/",
-        "nextEpisode": "2026-12-19T23:59:00+01:00",
-        "date": "19.12.2026",
-        "dateISO": "2026-12-19",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2025/06/gonul-dagi-sa-prevodom.jpg"
-      },
-      {
-        "id": "ruze-i-grehovi-guller-ve-gunahlar-tajne-proslosti",
-        "title": "ruze-i-grehovi-guller-ve-gunahlar-tajne-proslosti",
-        "sourceUrl": "https://turskeserije.tv/guller-ve-gunahlar/",
-        "nextEpisode": "2026-12-19T23:59:00+01:00",
-        "date": "19.12.2026",
-        "dateISO": "2026-12-19",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2025/10/guller-ve-gunahlar-sa-prevodom.jpg"
-      }
-    ],
-    "2026-12-20": [
       {
         "id": "daha-on-yedi-samo-17",
         "title": "daha-on-yedi-samo-17",
@@ -339,6 +347,16 @@
         "dateISO": "2026-12-22",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2026/09/anne-yarisi-sa-prevodom.jpg"
+      },
+      {
+        "id": "najbolji-san-esref-jedini-esref-tek",
+        "title": "najbolji-san-esref-jedini-esref-tek",
+        "sourceUrl": "https://turskeserije.tv/esref-tek/",
+        "nextEpisode": "2026-12-22T23:59:00+01:00",
+        "date": "22.12.2026",
+        "dateISO": "2026-12-22",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
       }
     ],
     "2026-12-23": [
@@ -373,6 +391,26 @@
         "dateISO": "2026-12-24",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2026/09/gunesin-dogdugu-yer-sa-prevodom.jpg"
+      },
+      {
+        "id": "suncani-dani-gunesli-gunler",
+        "title": "suncani-dani-gunesli-gunler",
+        "sourceUrl": "https://turskeserije.tv/gunesli-gunler/",
+        "nextEpisode": "2026-12-24T23:59:00+01:00",
+        "date": "24.12.2026",
+        "dateISO": "2026-12-24",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/gunesli-gunler-sa-prevodom.jpg"
+      },
+      {
+        "id": "crni-bunar-karakuyu",
+        "title": "crni-bunar-karakuyu",
+        "sourceUrl": "https://turskeserije.tv/karakuyu/",
+        "nextEpisode": "2026-12-24T23:59:00+01:00",
+        "date": "24.12.2026",
+        "dateISO": "2026-12-24",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/karakuyu-sa-prevodom.jpg"
       }
     ],
     "2026-12-25": [
@@ -395,6 +433,28 @@
         "dateISO": "2026-12-25",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2025/10/tasacak-bu-deniz-sa-prevodom.jpg"
+      }
+    ],
+    "2026-12-26": [
+      {
+        "id": "planina-ljubavi-gonul-dagi",
+        "title": "planina-ljubavi-gonul-dagi",
+        "sourceUrl": "https://turskeserije.tv/gonul-dagi/",
+        "nextEpisode": "2026-12-26T23:59:00+01:00",
+        "date": "26.12.2026",
+        "dateISO": "2026-12-26",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2025/06/gonul-dagi-sa-prevodom.jpg"
+      },
+      {
+        "id": "ruze-i-grehovi-guller-ve-gunahlar-tajne-proslosti",
+        "title": "ruze-i-grehovi-guller-ve-gunahlar-tajne-proslosti",
+        "sourceUrl": "https://turskeserije.tv/guller-ve-gunahlar/",
+        "nextEpisode": "2026-12-26T23:59:00+01:00",
+        "date": "26.12.2026",
+        "dateISO": "2026-12-26",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2025/10/guller-ve-gunahlar-sa-prevodom.jpg"
       }
     ]
   }
