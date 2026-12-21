@@ -1,76 +1,6 @@
 {
-  "updatedAt": "2026-12-20T14:15:20.036984+00:00",
+  "updatedAt": "2026-12-21T17:46:20.303655+00:00",
   "episodes": [
-    {
-      "id": "asiye",
-      "title": "asiye",
-      "sourceUrl": "https://turskeserije.tv/asiye/",
-      "nextEpisode": "2026-12-20T11:59:00+01:00",
-      "date": "20.12.2026",
-      "dateISO": "2026-12-20",
-      "time": "11:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
-    },
-    {
-      "id": "daha-on-yedi-samo-17",
-      "title": "daha-on-yedi-samo-17",
-      "sourceUrl": "https://turskeserije.tv/daha-on-yedi/",
-      "nextEpisode": "2026-12-20T23:59:00+01:00",
-      "date": "20.12.2026",
-      "dateISO": "2026-12-20",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/05/daha-on-yedi-sa-prevodom.jpg"
-    },
-    {
-      "id": "organizacija-teskilat",
-      "title": "organizacija-teskilat",
-      "sourceUrl": "https://turskeserije.tv/teskilat/",
-      "nextEpisode": "2026-12-20T23:59:00+01:00",
-      "date": "20.12.2026",
-      "dateISO": "2026-12-20",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2021/03/teskilat-sa-prevodom.jpg"
-    },
-    {
-      "id": "majstor-omur-omur-usta",
-      "title": "majstor-omur-omur-usta",
-      "sourceUrl": "https://turskeserije.tv/omur-usta/",
-      "nextEpisode": "2026-12-20T23:59:00+01:00",
-      "date": "20.12.2026",
-      "dateISO": "2026-12-20",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/09/omur-usta-sa-prevodom.jpg"
-    },
-    {
-      "id": "ljubicica-menekse",
-      "title": "ljubicica-menekse",
-      "sourceUrl": "https://turskeserije.tv/menekse/",
-      "nextEpisode": "2026-12-21T07:00:00+01:00",
-      "date": "21.12.2026",
-      "dateISO": "2026-12-21",
-      "time": "07:00",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
-    },
-    {
-      "id": "brak-je-predivan-evlilik-guzeldir",
-      "title": "brak-je-predivan-evlilik-guzeldir",
-      "sourceUrl": "https://turskeserije.tv/evlilik-guzeldir/",
-      "nextEpisode": "2026-12-21T12:59:00+01:00",
-      "date": "21.12.2026",
-      "dateISO": "2026-12-21",
-      "time": "12:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/09/evlilik-guzeldir-sa-prevodom.jpg"
-    },
-    {
-      "id": "sudbinom-povezani-arafta",
-      "title": "sudbinom-povezani-arafta",
-      "sourceUrl": "https://turskeserije.tv/arafta/",
-      "nextEpisode": "2026-12-21T23:59:00+01:00",
-      "date": "21.12.2026",
-      "dateISO": "2026-12-21",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2025/11/arafta-sa-prevodom.jpg"
-    },
     {
       "id": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
       "title": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
@@ -202,6 +132,16 @@
       "image": "https://turskeserije.tv/wp-content/uploads/2025/10/tasacak-bu-deniz-sa-prevodom.jpg"
     },
     {
+      "id": "asiye",
+      "title": "asiye",
+      "sourceUrl": "https://turskeserije.tv/asiye/",
+      "nextEpisode": "2026-12-26T11:59:00+01:00",
+      "date": "26.12.2026",
+      "dateISO": "2026-12-26",
+      "time": "11:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
+    },
+    {
       "id": "planina-ljubavi-gonul-dagi",
       "title": "planina-ljubavi-gonul-dagi",
       "sourceUrl": "https://turskeserije.tv/gonul-dagi/",
@@ -220,82 +160,60 @@
       "dateISO": "2026-12-26",
       "time": "23:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2025/10/guller-ve-gunahlar-sa-prevodom.jpg"
+    },
+    {
+      "id": "daha-on-yedi-samo-17",
+      "title": "daha-on-yedi-samo-17",
+      "sourceUrl": "https://turskeserije.tv/daha-on-yedi/",
+      "nextEpisode": "2026-12-27T23:59:00+01:00",
+      "date": "27.12.2026",
+      "dateISO": "2026-12-27",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/05/daha-on-yedi-sa-prevodom.jpg"
+    },
+    {
+      "id": "organizacija-teskilat",
+      "title": "organizacija-teskilat",
+      "sourceUrl": "https://turskeserije.tv/teskilat/",
+      "nextEpisode": "2026-12-27T23:59:00+01:00",
+      "date": "27.12.2026",
+      "dateISO": "2026-12-27",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2021/03/teskilat-sa-prevodom.jpg"
+    },
+    {
+      "id": "majstor-omur-omur-usta",
+      "title": "majstor-omur-omur-usta",
+      "sourceUrl": "https://turskeserije.tv/omur-usta/",
+      "nextEpisode": "2026-12-27T23:59:00+01:00",
+      "date": "27.12.2026",
+      "dateISO": "2026-12-27",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/09/omur-usta-sa-prevodom.jpg"
+    },
+    {
+      "id": "ljubicica-menekse",
+      "title": "ljubicica-menekse",
+      "sourceUrl": "https://turskeserije.tv/menekse/",
+      "nextEpisode": "2026-12-28T07:00:00+01:00",
+      "date": "28.12.2026",
+      "dateISO": "2026-12-28",
+      "time": "07:00",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
+    },
+    {
+      "id": "brak-je-predivan-evlilik-guzeldir",
+      "title": "brak-je-predivan-evlilik-guzeldir",
+      "sourceUrl": "https://turskeserije.tv/evlilik-guzeldir/",
+      "nextEpisode": "2026-12-28T12:59:00+01:00",
+      "date": "28.12.2026",
+      "dateISO": "2026-12-28",
+      "time": "12:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/09/evlilik-guzeldir-sa-prevodom.jpg"
     }
   ],
   "days": {
-    "2026-12-20": [
-      {
-        "id": "asiye",
-        "title": "asiye",
-        "sourceUrl": "https://turskeserije.tv/asiye/",
-        "nextEpisode": "2026-12-20T11:59:00+01:00",
-        "date": "20.12.2026",
-        "dateISO": "2026-12-20",
-        "time": "11:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
-      },
-      {
-        "id": "daha-on-yedi-samo-17",
-        "title": "daha-on-yedi-samo-17",
-        "sourceUrl": "https://turskeserije.tv/daha-on-yedi/",
-        "nextEpisode": "2026-12-20T23:59:00+01:00",
-        "date": "20.12.2026",
-        "dateISO": "2026-12-20",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/05/daha-on-yedi-sa-prevodom.jpg"
-      },
-      {
-        "id": "organizacija-teskilat",
-        "title": "organizacija-teskilat",
-        "sourceUrl": "https://turskeserije.tv/teskilat/",
-        "nextEpisode": "2026-12-20T23:59:00+01:00",
-        "date": "20.12.2026",
-        "dateISO": "2026-12-20",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2021/03/teskilat-sa-prevodom.jpg"
-      },
-      {
-        "id": "majstor-omur-omur-usta",
-        "title": "majstor-omur-omur-usta",
-        "sourceUrl": "https://turskeserije.tv/omur-usta/",
-        "nextEpisode": "2026-12-20T23:59:00+01:00",
-        "date": "20.12.2026",
-        "dateISO": "2026-12-20",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/09/omur-usta-sa-prevodom.jpg"
-      }
-    ],
     "2026-12-21": [
-      {
-        "id": "ljubicica-menekse",
-        "title": "ljubicica-menekse",
-        "sourceUrl": "https://turskeserije.tv/menekse/",
-        "nextEpisode": "2026-12-21T07:00:00+01:00",
-        "date": "21.12.2026",
-        "dateISO": "2026-12-21",
-        "time": "07:00",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
-      },
-      {
-        "id": "brak-je-predivan-evlilik-guzeldir",
-        "title": "brak-je-predivan-evlilik-guzeldir",
-        "sourceUrl": "https://turskeserije.tv/evlilik-guzeldir/",
-        "nextEpisode": "2026-12-21T12:59:00+01:00",
-        "date": "21.12.2026",
-        "dateISO": "2026-12-21",
-        "time": "12:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/09/evlilik-guzeldir-sa-prevodom.jpg"
-      },
-      {
-        "id": "sudbinom-povezani-arafta",
-        "title": "sudbinom-povezani-arafta",
-        "sourceUrl": "https://turskeserije.tv/arafta/",
-        "nextEpisode": "2026-12-21T23:59:00+01:00",
-        "date": "21.12.2026",
-        "dateISO": "2026-12-21",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2025/11/arafta-sa-prevodom.jpg"
-      },
       {
         "id": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
         "title": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
@@ -437,6 +355,16 @@
     ],
     "2026-12-26": [
       {
+        "id": "asiye",
+        "title": "asiye",
+        "sourceUrl": "https://turskeserije.tv/asiye/",
+        "nextEpisode": "2026-12-26T11:59:00+01:00",
+        "date": "26.12.2026",
+        "dateISO": "2026-12-26",
+        "time": "11:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
+      },
+      {
         "id": "planina-ljubavi-gonul-dagi",
         "title": "planina-ljubavi-gonul-dagi",
         "sourceUrl": "https://turskeserije.tv/gonul-dagi/",
@@ -455,6 +383,60 @@
         "dateISO": "2026-12-26",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2025/10/guller-ve-gunahlar-sa-prevodom.jpg"
+      }
+    ],
+    "2026-12-27": [
+      {
+        "id": "daha-on-yedi-samo-17",
+        "title": "daha-on-yedi-samo-17",
+        "sourceUrl": "https://turskeserije.tv/daha-on-yedi/",
+        "nextEpisode": "2026-12-27T23:59:00+01:00",
+        "date": "27.12.2026",
+        "dateISO": "2026-12-27",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/05/daha-on-yedi-sa-prevodom.jpg"
+      },
+      {
+        "id": "organizacija-teskilat",
+        "title": "organizacija-teskilat",
+        "sourceUrl": "https://turskeserije.tv/teskilat/",
+        "nextEpisode": "2026-12-27T23:59:00+01:00",
+        "date": "27.12.2026",
+        "dateISO": "2026-12-27",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2021/03/teskilat-sa-prevodom.jpg"
+      },
+      {
+        "id": "majstor-omur-omur-usta",
+        "title": "majstor-omur-omur-usta",
+        "sourceUrl": "https://turskeserije.tv/omur-usta/",
+        "nextEpisode": "2026-12-27T23:59:00+01:00",
+        "date": "27.12.2026",
+        "dateISO": "2026-12-27",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/09/omur-usta-sa-prevodom.jpg"
+      }
+    ],
+    "2026-12-28": [
+      {
+        "id": "ljubicica-menekse",
+        "title": "ljubicica-menekse",
+        "sourceUrl": "https://turskeserije.tv/menekse/",
+        "nextEpisode": "2026-12-28T07:00:00+01:00",
+        "date": "28.12.2026",
+        "dateISO": "2026-12-28",
+        "time": "07:00",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
+      },
+      {
+        "id": "brak-je-predivan-evlilik-guzeldir",
+        "title": "brak-je-predivan-evlilik-guzeldir",
+        "sourceUrl": "https://turskeserije.tv/evlilik-guzeldir/",
+        "nextEpisode": "2026-12-28T12:59:00+01:00",
+        "date": "28.12.2026",
+        "dateISO": "2026-12-28",
+        "time": "12:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/09/evlilik-guzeldir-sa-prevodom.jpg"
       }
     ]
   }
