@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2026-12-23T15:39:26.870786+00:00",
+  "updatedAt": "2026-12-24T15:35:53.654646+00:00",
   "episodes": [
-    {
-      "id": "vrata-ljubavi-sevdan-bir-ates",
-      "title": "vrata-ljubavi-sevdan-bir-ates",
-      "sourceUrl": "https://turskeserije.tv/sevdan-bir-ates/",
-      "nextEpisode": "2026-12-23T23:59:00+01:00",
-      "date": "23.12.2026",
-      "dateISO": "2026-12-23",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/09/sevdan-bir-ates-sa-prevodom.jpg"
-    },
-    {
-      "id": "nevesta-klopka-ljubavi-gelin",
-      "title": "nevesta-klopka-ljubavi-gelin",
-      "sourceUrl": "https://turskeserije.tv/gelin/",
-      "nextEpisode": "2026-12-23T23:59:00+01:00",
-      "date": "23.12.2026",
-      "dateISO": "2026-12-23",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
-    },
     {
       "id": "ti-si-ona-koju-volim-sevdigim-sensin",
       "title": "ti-si-ona-koju-volim-sevdigim-sensin",
@@ -40,6 +20,46 @@
       "dateISO": "2026-12-24",
       "time": "23:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2026/09/gunesin-dogdugu-yer-sa-prevodom.jpg"
+    },
+    {
+      "id": "nevesta-klopka-ljubavi-gelin",
+      "title": "nevesta-klopka-ljubavi-gelin",
+      "sourceUrl": "https://turskeserije.tv/gelin/",
+      "nextEpisode": "2026-12-24T23:59:00+01:00",
+      "date": "24.12.2026",
+      "dateISO": "2026-12-24",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
+    },
+    {
+      "id": "suncani-dani-gunesli-gunler",
+      "title": "suncani-dani-gunesli-gunler",
+      "sourceUrl": "https://turskeserije.tv/gunesli-gunler/",
+      "nextEpisode": "2026-12-24T23:59:00+01:00",
+      "date": "24.12.2026",
+      "dateISO": "2026-12-24",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/gunesli-gunler-sa-prevodom.jpg"
+    },
+    {
+      "id": "crni-bunar-karakuyu",
+      "title": "crni-bunar-karakuyu",
+      "sourceUrl": "https://turskeserije.tv/karakuyu/",
+      "nextEpisode": "2026-12-24T23:59:00+01:00",
+      "date": "24.12.2026",
+      "dateISO": "2026-12-24",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/karakuyu-sa-prevodom.jpg"
+    },
+    {
+      "id": "ljubicica-menekse",
+      "title": "ljubicica-menekse",
+      "sourceUrl": "https://turskeserije.tv/menekse/",
+      "nextEpisode": "2026-12-25T07:00:00+01:00",
+      "date": "25.12.2026",
+      "dateISO": "2026-12-25",
+      "time": "07:00",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
     },
     {
       "id": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
@@ -122,16 +142,6 @@
       "image": "https://turskeserije.tv/wp-content/uploads/2026/09/omur-usta-sa-prevodom.jpg"
     },
     {
-      "id": "ljubicica-menekse",
-      "title": "ljubicica-menekse",
-      "sourceUrl": "https://turskeserije.tv/menekse/",
-      "nextEpisode": "2026-12-28T07:00:00+01:00",
-      "date": "28.12.2026",
-      "dateISO": "2026-12-28",
-      "time": "07:00",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
-    },
-    {
       "id": "brak-je-predivan-evlilik-guzeldir",
       "title": "brak-je-predivan-evlilik-guzeldir",
       "sourceUrl": "https://turskeserije.tv/evlilik-guzeldir/",
@@ -190,31 +200,19 @@
       "dateISO": "2026-12-29",
       "time": "23:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
+    },
+    {
+      "id": "vrata-ljubavi-sevdan-bir-ates",
+      "title": "vrata-ljubavi-sevdan-bir-ates",
+      "sourceUrl": "https://turskeserije.tv/sevdan-bir-ates/",
+      "nextEpisode": "2026-12-30T23:59:00+01:00",
+      "date": "30.12.2026",
+      "dateISO": "2026-12-30",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/09/sevdan-bir-ates-sa-prevodom.jpg"
     }
   ],
   "days": {
-    "2026-12-23": [
-      {
-        "id": "vrata-ljubavi-sevdan-bir-ates",
-        "title": "vrata-ljubavi-sevdan-bir-ates",
-        "sourceUrl": "https://turskeserije.tv/sevdan-bir-ates/",
-        "nextEpisode": "2026-12-23T23:59:00+01:00",
-        "date": "23.12.2026",
-        "dateISO": "2026-12-23",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/09/sevdan-bir-ates-sa-prevodom.jpg"
-      },
-      {
-        "id": "nevesta-klopka-ljubavi-gelin",
-        "title": "nevesta-klopka-ljubavi-gelin",
-        "sourceUrl": "https://turskeserije.tv/gelin/",
-        "nextEpisode": "2026-12-23T23:59:00+01:00",
-        "date": "23.12.2026",
-        "dateISO": "2026-12-23",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
-      }
-    ],
     "2026-12-24": [
       {
         "id": "ti-si-ona-koju-volim-sevdigim-sensin",
@@ -235,9 +233,49 @@
         "dateISO": "2026-12-24",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2026/09/gunesin-dogdugu-yer-sa-prevodom.jpg"
+      },
+      {
+        "id": "nevesta-klopka-ljubavi-gelin",
+        "title": "nevesta-klopka-ljubavi-gelin",
+        "sourceUrl": "https://turskeserije.tv/gelin/",
+        "nextEpisode": "2026-12-24T23:59:00+01:00",
+        "date": "24.12.2026",
+        "dateISO": "2026-12-24",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
+      },
+      {
+        "id": "suncani-dani-gunesli-gunler",
+        "title": "suncani-dani-gunesli-gunler",
+        "sourceUrl": "https://turskeserije.tv/gunesli-gunler/",
+        "nextEpisode": "2026-12-24T23:59:00+01:00",
+        "date": "24.12.2026",
+        "dateISO": "2026-12-24",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/gunesli-gunler-sa-prevodom.jpg"
+      },
+      {
+        "id": "crni-bunar-karakuyu",
+        "title": "crni-bunar-karakuyu",
+        "sourceUrl": "https://turskeserije.tv/karakuyu/",
+        "nextEpisode": "2026-12-24T23:59:00+01:00",
+        "date": "24.12.2026",
+        "dateISO": "2026-12-24",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/karakuyu-sa-prevodom.jpg"
       }
     ],
     "2026-12-25": [
+      {
+        "id": "ljubicica-menekse",
+        "title": "ljubicica-menekse",
+        "sourceUrl": "https://turskeserije.tv/menekse/",
+        "nextEpisode": "2026-12-25T07:00:00+01:00",
+        "date": "25.12.2026",
+        "dateISO": "2026-12-25",
+        "time": "07:00",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
+      },
       {
         "id": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
         "title": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
@@ -325,16 +363,6 @@
     ],
     "2026-12-28": [
       {
-        "id": "ljubicica-menekse",
-        "title": "ljubicica-menekse",
-        "sourceUrl": "https://turskeserije.tv/menekse/",
-        "nextEpisode": "2026-12-28T07:00:00+01:00",
-        "date": "28.12.2026",
-        "dateISO": "2026-12-28",
-        "time": "07:00",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
-      },
-      {
         "id": "brak-je-predivan-evlilik-guzeldir",
         "title": "brak-je-predivan-evlilik-guzeldir",
         "sourceUrl": "https://turskeserije.tv/evlilik-guzeldir/",
@@ -395,6 +423,18 @@
         "dateISO": "2026-12-29",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
+      }
+    ],
+    "2026-12-30": [
+      {
+        "id": "vrata-ljubavi-sevdan-bir-ates",
+        "title": "vrata-ljubavi-sevdan-bir-ates",
+        "sourceUrl": "https://turskeserije.tv/sevdan-bir-ates/",
+        "nextEpisode": "2026-12-30T23:59:00+01:00",
+        "date": "30.12.2026",
+        "dateISO": "2026-12-30",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/09/sevdan-bir-ates-sa-prevodom.jpg"
       }
     ]
   }
