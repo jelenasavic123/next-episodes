@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-28T18:51:00.593184+00:00",
+  "updatedAt": "2026-12-29T16:22:28.936366+00:00",
   "episodes": [
-    {
-      "id": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
-      "title": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
-      "sourceUrl": "https://turskeserije.tv/alti-ustu-istanbul/",
-      "nextEpisode": "2026-12-28T23:59:00+01:00",
-      "date": "28.12.2026",
-      "dateISO": "2026-12-28",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/06/alti-ustu-istanbul-sa-prevodom.jpg"
-    },
-    {
-      "id": "daleki-grad-uzak-sehir",
-      "title": "daleki-grad-uzak-sehir",
-      "sourceUrl": "https://turskeserije.tv/uzak-sehir/",
-      "nextEpisode": "2026-12-28T23:59:00+01:00",
-      "date": "28.12.2026",
-      "dateISO": "2026-12-28",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2024/11/uzak-sehir-sa-prevodom.jpg"
-    },
-    {
-      "id": "nevesta-klopka-ljubavi-gelin",
-      "title": "nevesta-klopka-ljubavi-gelin",
-      "sourceUrl": "https://turskeserije.tv/gelin/",
-      "nextEpisode": "2026-12-28T23:59:00+01:00",
-      "date": "28.12.2026",
-      "dateISO": "2026-12-28",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
-    },
-    {
-      "id": "ljubicica-menekse",
-      "title": "ljubicica-menekse",
-      "sourceUrl": "https://turskeserije.tv/menekse/",
-      "nextEpisode": "2026-12-29T07:00:00+01:00",
-      "date": "29.12.2026",
-      "dateISO": "2026-12-29",
-      "time": "07:00",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
-    },
     {
       "id": "slana-kafa-tuzlu-kahve",
       "title": "slana-kafa-tuzlu-kahve",
@@ -62,6 +22,36 @@
       "image": "https://turskeserije.tv/wp-content/uploads/2026/09/anne-yarisi-sa-prevodom.jpg"
     },
     {
+      "id": "nevesta-klopka-ljubavi-gelin",
+      "title": "nevesta-klopka-ljubavi-gelin",
+      "sourceUrl": "https://turskeserije.tv/gelin/",
+      "nextEpisode": "2026-12-29T23:59:00+01:00",
+      "date": "29.12.2026",
+      "dateISO": "2026-12-29",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
+    },
+    {
+      "id": "najbolji-san-esref-jedini-esref-tek",
+      "title": "najbolji-san-esref-jedini-esref-tek",
+      "sourceUrl": "https://turskeserije.tv/esref-tek/",
+      "nextEpisode": "2026-12-29T23:59:00+01:00",
+      "date": "29.12.2026",
+      "dateISO": "2026-12-29",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
+    },
+    {
+      "id": "ljubicica-menekse",
+      "title": "ljubicica-menekse",
+      "sourceUrl": "https://turskeserije.tv/menekse/",
+      "nextEpisode": "2026-12-30T07:00:00+01:00",
+      "date": "30.12.2026",
+      "dateISO": "2026-12-30",
+      "time": "07:00",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
+    },
+    {
       "id": "vrata-ljubavi-sevdan-bir-ates",
       "title": "vrata-ljubavi-sevdan-bir-ates",
       "sourceUrl": "https://turskeserije.tv/sevdan-bir-ates/",
@@ -80,6 +70,26 @@
       "dateISO": "2026-12-31",
       "time": "23:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2026/09/gunesin-dogdugu-yer-sa-prevodom.jpg"
+    },
+    {
+      "id": "suncani-dani-gunesli-gunler",
+      "title": "suncani-dani-gunesli-gunler",
+      "sourceUrl": "https://turskeserije.tv/gunesli-gunler/",
+      "nextEpisode": "2026-12-31T23:59:00+01:00",
+      "date": "31.12.2026",
+      "dateISO": "2026-12-31",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/gunesli-gunler-sa-prevodom.jpg"
+    },
+    {
+      "id": "crni-bunar-karakuyu",
+      "title": "crni-bunar-karakuyu",
+      "sourceUrl": "https://turskeserije.tv/karakuyu/",
+      "nextEpisode": "2026-12-31T23:59:00+01:00",
+      "date": "31.12.2026",
+      "dateISO": "2026-12-31",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/karakuyu-sa-prevodom.jpg"
     },
     {
       "id": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
@@ -170,52 +180,30 @@
       "dateISO": "2027-01-04",
       "time": "12:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2026/09/evlilik-guzeldir-sa-prevodom.jpg"
+    },
+    {
+      "id": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
+      "title": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
+      "sourceUrl": "https://turskeserije.tv/alti-ustu-istanbul/",
+      "nextEpisode": "2027-01-04T23:59:00+01:00",
+      "date": "04.01.2027",
+      "dateISO": "2027-01-04",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/06/alti-ustu-istanbul-sa-prevodom.jpg"
+    },
+    {
+      "id": "daleki-grad-uzak-sehir",
+      "title": "daleki-grad-uzak-sehir",
+      "sourceUrl": "https://turskeserije.tv/uzak-sehir/",
+      "nextEpisode": "2027-01-04T23:59:00+01:00",
+      "date": "04.01.2027",
+      "dateISO": "2027-01-04",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2024/11/uzak-sehir-sa-prevodom.jpg"
     }
   ],
   "days": {
-    "2026-12-28": [
-      {
-        "id": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
-        "title": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
-        "sourceUrl": "https://turskeserije.tv/alti-ustu-istanbul/",
-        "nextEpisode": "2026-12-28T23:59:00+01:00",
-        "date": "28.12.2026",
-        "dateISO": "2026-12-28",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/06/alti-ustu-istanbul-sa-prevodom.jpg"
-      },
-      {
-        "id": "daleki-grad-uzak-sehir",
-        "title": "daleki-grad-uzak-sehir",
-        "sourceUrl": "https://turskeserije.tv/uzak-sehir/",
-        "nextEpisode": "2026-12-28T23:59:00+01:00",
-        "date": "28.12.2026",
-        "dateISO": "2026-12-28",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2024/11/uzak-sehir-sa-prevodom.jpg"
-      },
-      {
-        "id": "nevesta-klopka-ljubavi-gelin",
-        "title": "nevesta-klopka-ljubavi-gelin",
-        "sourceUrl": "https://turskeserije.tv/gelin/",
-        "nextEpisode": "2026-12-28T23:59:00+01:00",
-        "date": "28.12.2026",
-        "dateISO": "2026-12-28",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
-      }
-    ],
     "2026-12-29": [
-      {
-        "id": "ljubicica-menekse",
-        "title": "ljubicica-menekse",
-        "sourceUrl": "https://turskeserije.tv/menekse/",
-        "nextEpisode": "2026-12-29T07:00:00+01:00",
-        "date": "29.12.2026",
-        "dateISO": "2026-12-29",
-        "time": "07:00",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
-      },
       {
         "id": "slana-kafa-tuzlu-kahve",
         "title": "slana-kafa-tuzlu-kahve",
@@ -235,9 +223,39 @@
         "dateISO": "2026-12-29",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2026/09/anne-yarisi-sa-prevodom.jpg"
+      },
+      {
+        "id": "nevesta-klopka-ljubavi-gelin",
+        "title": "nevesta-klopka-ljubavi-gelin",
+        "sourceUrl": "https://turskeserije.tv/gelin/",
+        "nextEpisode": "2026-12-29T23:59:00+01:00",
+        "date": "29.12.2026",
+        "dateISO": "2026-12-29",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
+      },
+      {
+        "id": "najbolji-san-esref-jedini-esref-tek",
+        "title": "najbolji-san-esref-jedini-esref-tek",
+        "sourceUrl": "https://turskeserije.tv/esref-tek/",
+        "nextEpisode": "2026-12-29T23:59:00+01:00",
+        "date": "29.12.2026",
+        "dateISO": "2026-12-29",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
       }
     ],
     "2026-12-30": [
+      {
+        "id": "ljubicica-menekse",
+        "title": "ljubicica-menekse",
+        "sourceUrl": "https://turskeserije.tv/menekse/",
+        "nextEpisode": "2026-12-30T07:00:00+01:00",
+        "date": "30.12.2026",
+        "dateISO": "2026-12-30",
+        "time": "07:00",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
+      },
       {
         "id": "vrata-ljubavi-sevdan-bir-ates",
         "title": "vrata-ljubavi-sevdan-bir-ates",
@@ -259,6 +277,26 @@
         "dateISO": "2026-12-31",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2026/09/gunesin-dogdugu-yer-sa-prevodom.jpg"
+      },
+      {
+        "id": "suncani-dani-gunesli-gunler",
+        "title": "suncani-dani-gunesli-gunler",
+        "sourceUrl": "https://turskeserije.tv/gunesli-gunler/",
+        "nextEpisode": "2026-12-31T23:59:00+01:00",
+        "date": "31.12.2026",
+        "dateISO": "2026-12-31",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/gunesli-gunler-sa-prevodom.jpg"
+      },
+      {
+        "id": "crni-bunar-karakuyu",
+        "title": "crni-bunar-karakuyu",
+        "sourceUrl": "https://turskeserije.tv/karakuyu/",
+        "nextEpisode": "2026-12-31T23:59:00+01:00",
+        "date": "31.12.2026",
+        "dateISO": "2026-12-31",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/karakuyu-sa-prevodom.jpg"
       }
     ],
     "2027-01-01": [
@@ -357,6 +395,26 @@
         "dateISO": "2027-01-04",
         "time": "12:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2026/09/evlilik-guzeldir-sa-prevodom.jpg"
+      },
+      {
+        "id": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
+        "title": "iznad-i-ispod-istanbula-alti-ustu-istanbul",
+        "sourceUrl": "https://turskeserije.tv/alti-ustu-istanbul/",
+        "nextEpisode": "2027-01-04T23:59:00+01:00",
+        "date": "04.01.2027",
+        "dateISO": "2027-01-04",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/06/alti-ustu-istanbul-sa-prevodom.jpg"
+      },
+      {
+        "id": "daleki-grad-uzak-sehir",
+        "title": "daleki-grad-uzak-sehir",
+        "sourceUrl": "https://turskeserije.tv/uzak-sehir/",
+        "nextEpisode": "2027-01-04T23:59:00+01:00",
+        "date": "04.01.2027",
+        "dateISO": "2027-01-04",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2024/11/uzak-sehir-sa-prevodom.jpg"
       }
     ]
   }
