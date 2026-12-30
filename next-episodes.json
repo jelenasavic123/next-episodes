@@ -1,56 +1,6 @@
 {
-  "updatedAt": "2026-12-29T16:22:28.936366+00:00",
+  "updatedAt": "2026-12-30T15:56:45.261985+00:00",
   "episodes": [
-    {
-      "id": "slana-kafa-tuzlu-kahve",
-      "title": "slana-kafa-tuzlu-kahve",
-      "sourceUrl": "https://turskeserije.tv/tuzlu-kahve/",
-      "nextEpisode": "2026-12-29T23:59:00+01:00",
-      "date": "29.12.2026",
-      "dateISO": "2026-12-29",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/09/slana-kafa-sa-prevodom.jpg"
-    },
-    {
-      "id": "druga-majka-anne-yarisi",
-      "title": "druga-majka-anne-yarisi",
-      "sourceUrl": "https://turskeserije.tv/anne-yarisi/",
-      "nextEpisode": "2026-12-29T23:59:00+01:00",
-      "date": "29.12.2026",
-      "dateISO": "2026-12-29",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/09/anne-yarisi-sa-prevodom.jpg"
-    },
-    {
-      "id": "nevesta-klopka-ljubavi-gelin",
-      "title": "nevesta-klopka-ljubavi-gelin",
-      "sourceUrl": "https://turskeserije.tv/gelin/",
-      "nextEpisode": "2026-12-29T23:59:00+01:00",
-      "date": "29.12.2026",
-      "dateISO": "2026-12-29",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
-    },
-    {
-      "id": "najbolji-san-esref-jedini-esref-tek",
-      "title": "najbolji-san-esref-jedini-esref-tek",
-      "sourceUrl": "https://turskeserije.tv/esref-tek/",
-      "nextEpisode": "2026-12-29T23:59:00+01:00",
-      "date": "29.12.2026",
-      "dateISO": "2026-12-29",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
-    },
-    {
-      "id": "ljubicica-menekse",
-      "title": "ljubicica-menekse",
-      "sourceUrl": "https://turskeserije.tv/menekse/",
-      "nextEpisode": "2026-12-30T07:00:00+01:00",
-      "date": "30.12.2026",
-      "dateISO": "2026-12-30",
-      "time": "07:00",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
-    },
     {
       "id": "vrata-ljubavi-sevdan-bir-ates",
       "title": "vrata-ljubavi-sevdan-bir-ates",
@@ -60,6 +10,26 @@
       "dateISO": "2026-12-30",
       "time": "23:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2026/09/sevdan-bir-ates-sa-prevodom.jpg"
+    },
+    {
+      "id": "nevesta-klopka-ljubavi-gelin",
+      "title": "nevesta-klopka-ljubavi-gelin",
+      "sourceUrl": "https://turskeserije.tv/gelin/",
+      "nextEpisode": "2026-12-30T23:59:00+01:00",
+      "date": "30.12.2026",
+      "dateISO": "2026-12-30",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
+    },
+    {
+      "id": "ljubicica-menekse",
+      "title": "ljubicica-menekse",
+      "sourceUrl": "https://turskeserije.tv/menekse/",
+      "nextEpisode": "2026-12-31T07:00:00+01:00",
+      "date": "31.12.2026",
+      "dateISO": "2026-12-31",
+      "time": "07:00",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
     },
     {
       "id": "gde-sunce-izlazi-devojke-sunca-gunesin-dogdugu-yer",
@@ -200,62 +170,50 @@
       "dateISO": "2027-01-04",
       "time": "23:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2024/11/uzak-sehir-sa-prevodom.jpg"
+    },
+    {
+      "id": "slana-kafa-tuzlu-kahve",
+      "title": "slana-kafa-tuzlu-kahve",
+      "sourceUrl": "https://turskeserije.tv/tuzlu-kahve/",
+      "nextEpisode": "2027-01-05T23:59:00+01:00",
+      "date": "05.01.2027",
+      "dateISO": "2027-01-05",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/09/slana-kafa-sa-prevodom.jpg"
+    },
+    {
+      "id": "druga-majka-anne-yarisi",
+      "title": "druga-majka-anne-yarisi",
+      "sourceUrl": "https://turskeserije.tv/anne-yarisi/",
+      "nextEpisode": "2027-01-05T23:59:00+01:00",
+      "date": "05.01.2027",
+      "dateISO": "2027-01-05",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/09/anne-yarisi-sa-prevodom.jpg"
+    },
+    {
+      "id": "susno-leto-suvo-leto-susuz-yaz",
+      "title": "susno-leto-suvo-leto-susuz-yaz",
+      "sourceUrl": "https://turskeserije.tv/susuz-yaz/",
+      "nextEpisode": "2027-01-05T23:59:00+01:00",
+      "date": "05.01.2027",
+      "dateISO": "2027-01-05",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/susuz-yaz-sa-prevodom.jpg"
+    },
+    {
+      "id": "najbolji-san-esref-jedini-esref-tek",
+      "title": "najbolji-san-esref-jedini-esref-tek",
+      "sourceUrl": "https://turskeserije.tv/esref-tek/",
+      "nextEpisode": "2027-01-05T23:59:00+01:00",
+      "date": "05.01.2027",
+      "dateISO": "2027-01-05",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
     }
   ],
   "days": {
-    "2026-12-29": [
-      {
-        "id": "slana-kafa-tuzlu-kahve",
-        "title": "slana-kafa-tuzlu-kahve",
-        "sourceUrl": "https://turskeserije.tv/tuzlu-kahve/",
-        "nextEpisode": "2026-12-29T23:59:00+01:00",
-        "date": "29.12.2026",
-        "dateISO": "2026-12-29",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/09/slana-kafa-sa-prevodom.jpg"
-      },
-      {
-        "id": "druga-majka-anne-yarisi",
-        "title": "druga-majka-anne-yarisi",
-        "sourceUrl": "https://turskeserije.tv/anne-yarisi/",
-        "nextEpisode": "2026-12-29T23:59:00+01:00",
-        "date": "29.12.2026",
-        "dateISO": "2026-12-29",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/09/anne-yarisi-sa-prevodom.jpg"
-      },
-      {
-        "id": "nevesta-klopka-ljubavi-gelin",
-        "title": "nevesta-klopka-ljubavi-gelin",
-        "sourceUrl": "https://turskeserije.tv/gelin/",
-        "nextEpisode": "2026-12-29T23:59:00+01:00",
-        "date": "29.12.2026",
-        "dateISO": "2026-12-29",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
-      },
-      {
-        "id": "najbolji-san-esref-jedini-esref-tek",
-        "title": "najbolji-san-esref-jedini-esref-tek",
-        "sourceUrl": "https://turskeserije.tv/esref-tek/",
-        "nextEpisode": "2026-12-29T23:59:00+01:00",
-        "date": "29.12.2026",
-        "dateISO": "2026-12-29",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
-      }
-    ],
     "2026-12-30": [
-      {
-        "id": "ljubicica-menekse",
-        "title": "ljubicica-menekse",
-        "sourceUrl": "https://turskeserije.tv/menekse/",
-        "nextEpisode": "2026-12-30T07:00:00+01:00",
-        "date": "30.12.2026",
-        "dateISO": "2026-12-30",
-        "time": "07:00",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
-      },
       {
         "id": "vrata-ljubavi-sevdan-bir-ates",
         "title": "vrata-ljubavi-sevdan-bir-ates",
@@ -265,9 +223,29 @@
         "dateISO": "2026-12-30",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2026/09/sevdan-bir-ates-sa-prevodom.jpg"
+      },
+      {
+        "id": "nevesta-klopka-ljubavi-gelin",
+        "title": "nevesta-klopka-ljubavi-gelin",
+        "sourceUrl": "https://turskeserije.tv/gelin/",
+        "nextEpisode": "2026-12-30T23:59:00+01:00",
+        "date": "30.12.2026",
+        "dateISO": "2026-12-30",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2024/02/gelin-sa-prevodom.jpg"
       }
     ],
     "2026-12-31": [
+      {
+        "id": "ljubicica-menekse",
+        "title": "ljubicica-menekse",
+        "sourceUrl": "https://turskeserije.tv/menekse/",
+        "nextEpisode": "2026-12-31T07:00:00+01:00",
+        "date": "31.12.2026",
+        "dateISO": "2026-12-31",
+        "time": "07:00",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/menekse-sa-prevodom.jpg"
+      },
       {
         "id": "gde-sunce-izlazi-devojke-sunca-gunesin-dogdugu-yer",
         "title": "gde-sunce-izlazi-devojke-sunca-gunesin-dogdugu-yer",
@@ -415,6 +393,48 @@
         "dateISO": "2027-01-04",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2024/11/uzak-sehir-sa-prevodom.jpg"
+      }
+    ],
+    "2027-01-05": [
+      {
+        "id": "slana-kafa-tuzlu-kahve",
+        "title": "slana-kafa-tuzlu-kahve",
+        "sourceUrl": "https://turskeserije.tv/tuzlu-kahve/",
+        "nextEpisode": "2027-01-05T23:59:00+01:00",
+        "date": "05.01.2027",
+        "dateISO": "2027-01-05",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/09/slana-kafa-sa-prevodom.jpg"
+      },
+      {
+        "id": "druga-majka-anne-yarisi",
+        "title": "druga-majka-anne-yarisi",
+        "sourceUrl": "https://turskeserije.tv/anne-yarisi/",
+        "nextEpisode": "2027-01-05T23:59:00+01:00",
+        "date": "05.01.2027",
+        "dateISO": "2027-01-05",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/09/anne-yarisi-sa-prevodom.jpg"
+      },
+      {
+        "id": "susno-leto-suvo-leto-susuz-yaz",
+        "title": "susno-leto-suvo-leto-susuz-yaz",
+        "sourceUrl": "https://turskeserije.tv/susuz-yaz/",
+        "nextEpisode": "2027-01-05T23:59:00+01:00",
+        "date": "05.01.2027",
+        "dateISO": "2027-01-05",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/susuz-yaz-sa-prevodom.jpg"
+      },
+      {
+        "id": "najbolji-san-esref-jedini-esref-tek",
+        "title": "najbolji-san-esref-jedini-esref-tek",
+        "sourceUrl": "https://turskeserije.tv/esref-tek/",
+        "nextEpisode": "2027-01-05T23:59:00+01:00",
+        "date": "05.01.2027",
+        "dateISO": "2027-01-05",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
       }
     ]
   }
