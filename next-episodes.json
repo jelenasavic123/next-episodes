@@ -1,36 +1,6 @@
 {
-  "updatedAt": "2027-01-01T16:31:09.294657+00:00",
+  "updatedAt": "2027-01-02T15:14:26.893762+00:00",
   "episodes": [
-    {
-      "id": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
-      "title": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
-      "sourceUrl": "https://turskeserije.tv/kizilcik-serbeti/",
-      "nextEpisode": "2027-01-01T23:59:00+01:00",
-      "date": "01.01.2027",
-      "dateISO": "2027-01-01",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2022/11/kizilcik-serbeti-sa-prevodom.jpg"
-    },
-    {
-      "id": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
-      "title": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
-      "sourceUrl": "https://turskeserije.tv/tasacak-bu-deniz/",
-      "nextEpisode": "2027-01-01T23:59:00+01:00",
-      "date": "01.01.2027",
-      "dateISO": "2027-01-01",
-      "time": "23:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2025/10/tasacak-bu-deniz-sa-prevodom.jpg"
-    },
-    {
-      "id": "asiye",
-      "title": "asiye",
-      "sourceUrl": "https://turskeserije.tv/asiye/",
-      "nextEpisode": "2027-01-02T11:59:00+01:00",
-      "date": "02.01.2027",
-      "dateISO": "2027-01-02",
-      "time": "11:59",
-      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
-    },
     {
       "id": "planina-ljubavi-gonul-dagi",
       "title": "planina-ljubavi-gonul-dagi",
@@ -50,6 +20,16 @@
       "dateISO": "2027-01-02",
       "time": "23:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2025/10/guller-ve-gunahlar-sa-prevodom.jpg"
+    },
+    {
+      "id": "asiye",
+      "title": "asiye",
+      "sourceUrl": "https://turskeserije.tv/asiye/",
+      "nextEpisode": "2027-01-03T11:59:00+01:00",
+      "date": "03.01.2027",
+      "dateISO": "2027-01-03",
+      "time": "11:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
     },
     {
       "id": "daha-on-yedi-samo-17",
@@ -150,42 +130,50 @@
       "dateISO": "2027-01-05",
       "time": "23:59",
       "image": "https://turskeserije.tv/wp-content/uploads/2026/12/susuz-yaz-sa-prevodom.jpg"
+    },
+    {
+      "id": "najbolji-san-esref-jedini-esref-tek",
+      "title": "najbolji-san-esref-jedini-esref-tek",
+      "sourceUrl": "https://turskeserije.tv/esref-tek/",
+      "nextEpisode": "2027-01-05T23:59:00+01:00",
+      "date": "05.01.2027",
+      "dateISO": "2027-01-05",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
+    },
+    {
+      "id": "suncani-dani-gunesli-gunler",
+      "title": "suncani-dani-gunesli-gunler",
+      "sourceUrl": "https://turskeserije.tv/gunesli-gunler/",
+      "nextEpisode": "2027-01-07T23:59:00+01:00",
+      "date": "07.01.2027",
+      "dateISO": "2027-01-07",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/gunesli-gunler-sa-prevodom.jpg"
+    },
+    {
+      "id": "crni-bunar-karakuyu",
+      "title": "crni-bunar-karakuyu",
+      "sourceUrl": "https://turskeserije.tv/karakuyu/",
+      "nextEpisode": "2027-01-07T23:59:00+01:00",
+      "date": "07.01.2027",
+      "dateISO": "2027-01-07",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2026/12/karakuyu-sa-prevodom.jpg"
+    },
+    {
+      "id": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
+      "title": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
+      "sourceUrl": "https://turskeserije.tv/tasacak-bu-deniz/",
+      "nextEpisode": "2027-01-08T23:59:00+01:00",
+      "date": "08.01.2027",
+      "dateISO": "2027-01-08",
+      "time": "23:59",
+      "image": "https://turskeserije.tv/wp-content/uploads/2025/10/tasacak-bu-deniz-sa-prevodom.jpg"
     }
   ],
   "days": {
-    "2027-01-01": [
-      {
-        "id": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
-        "title": "caj-od-brusnice-mostovi-zivota-kizilcik-serbeti-jedina-ljubav",
-        "sourceUrl": "https://turskeserije.tv/kizilcik-serbeti/",
-        "nextEpisode": "2027-01-01T23:59:00+01:00",
-        "date": "01.01.2027",
-        "dateISO": "2027-01-01",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2022/11/kizilcik-serbeti-sa-prevodom.jpg"
-      },
-      {
-        "id": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
-        "title": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
-        "sourceUrl": "https://turskeserije.tv/tasacak-bu-deniz/",
-        "nextEpisode": "2027-01-01T23:59:00+01:00",
-        "date": "01.01.2027",
-        "dateISO": "2027-01-01",
-        "time": "23:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2025/10/tasacak-bu-deniz-sa-prevodom.jpg"
-      }
-    ],
     "2027-01-02": [
-      {
-        "id": "asiye",
-        "title": "asiye",
-        "sourceUrl": "https://turskeserije.tv/asiye/",
-        "nextEpisode": "2027-01-02T11:59:00+01:00",
-        "date": "02.01.2027",
-        "dateISO": "2027-01-02",
-        "time": "11:59",
-        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
-      },
       {
         "id": "planina-ljubavi-gonul-dagi",
         "title": "planina-ljubavi-gonul-dagi",
@@ -208,6 +196,16 @@
       }
     ],
     "2027-01-03": [
+      {
+        "id": "asiye",
+        "title": "asiye",
+        "sourceUrl": "https://turskeserije.tv/asiye/",
+        "nextEpisode": "2027-01-03T11:59:00+01:00",
+        "date": "03.01.2027",
+        "dateISO": "2027-01-03",
+        "time": "11:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/asiye-sa-prevodom.jpg"
+      },
       {
         "id": "daha-on-yedi-samo-17",
         "title": "daha-on-yedi-samo-17",
@@ -311,6 +309,50 @@
         "dateISO": "2027-01-05",
         "time": "23:59",
         "image": "https://turskeserije.tv/wp-content/uploads/2026/12/susuz-yaz-sa-prevodom.jpg"
+      },
+      {
+        "id": "najbolji-san-esref-jedini-esref-tek",
+        "title": "najbolji-san-esref-jedini-esref-tek",
+        "sourceUrl": "https://turskeserije.tv/esref-tek/",
+        "nextEpisode": "2027-01-05T23:59:00+01:00",
+        "date": "05.01.2027",
+        "dateISO": "2027-01-05",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/esref-tek-sa-prevodom.jpg"
+      }
+    ],
+    "2027-01-07": [
+      {
+        "id": "suncani-dani-gunesli-gunler",
+        "title": "suncani-dani-gunesli-gunler",
+        "sourceUrl": "https://turskeserije.tv/gunesli-gunler/",
+        "nextEpisode": "2027-01-07T23:59:00+01:00",
+        "date": "07.01.2027",
+        "dateISO": "2027-01-07",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/gunesli-gunler-sa-prevodom.jpg"
+      },
+      {
+        "id": "crni-bunar-karakuyu",
+        "title": "crni-bunar-karakuyu",
+        "sourceUrl": "https://turskeserije.tv/karakuyu/",
+        "nextEpisode": "2027-01-07T23:59:00+01:00",
+        "date": "07.01.2027",
+        "dateISO": "2027-01-07",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2026/12/karakuyu-sa-prevodom.jpg"
+      }
+    ],
+    "2027-01-08": [
+      {
+        "id": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
+        "title": "ovo-more-ce-se-preliti-tasacak-bu-deniz",
+        "sourceUrl": "https://turskeserije.tv/tasacak-bu-deniz/",
+        "nextEpisode": "2027-01-08T23:59:00+01:00",
+        "date": "08.01.2027",
+        "dateISO": "2027-01-08",
+        "time": "23:59",
+        "image": "https://turskeserije.tv/wp-content/uploads/2025/10/tasacak-bu-deniz-sa-prevodom.jpg"
       }
     ]
   }
